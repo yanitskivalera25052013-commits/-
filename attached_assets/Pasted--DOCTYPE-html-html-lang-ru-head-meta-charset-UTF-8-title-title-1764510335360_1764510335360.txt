@@ -1,0 +1,96 @@
+!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Простой сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+        }
+        
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            justify-content: space-evenly;
+            background-color: #333;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 16px;
+            display: block;
+        }
+        
+        main {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Шапка -->
+    <header>
+        <h1>Добро пожаловать!</h1>
+    </header>
+    
+    <!-- Навигация -->
+    <nav>
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Основной контент -->
+    <main id="home">
+        <section>
+            <h2>Добро пожаловать на наш сайт!</h2>
+            <p>Здесь вы можете найти полезную информацию.</p>
+        </section>
+        
+        <section id="about">
+            <h2>О нас</h2>
+            <p>Мы команда энтузиастов, создающих классные проекты.</p>
+        </section>
+        
+        <section id="contact">
+            <h2>Связаться с нами</h2>
+            <p>Свяжитесь с нами по электронной почте:</p>
+            <address>example@example.com</address>
+        </section>
+    </main>
+    
+    <!-- Подвал -->
+    <footer>
+        © Простой Сайт 2025
+    </footer>
+
+</body>
+</html>
